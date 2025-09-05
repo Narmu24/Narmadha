@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        /* Base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #764ba2;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .btn:hover {
+            background: #333;
+            color: white;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: #333;
+            padding: 10px 0;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .navbar li {
+            margin: 0 15px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sections */
+        main {
+            padding: 40px 0;
+        }
+
+        main section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #764ba2;
+            margin-bottom: 10px;
+        }
+
+        /* Projects */
+        .project {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid #764ba2;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-bottom: 10px;
+        }
+
+        /* Features / Skills */
+        .features-list {
+            list-style: none;
+            padding-left: 20px;
+        }
+
+        .features-list li {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .navbar ul {
+                flex-direction: column;
+            }
+
+            .navbar li {
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Hi, I'm G.Narmadha</h1>
+            <p>Web Developer | Designer | Problem Solver</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="container">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I’m a web developer passionate about creating clean, responsive websites and user-friendly applications using modern technologies.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="project">
+                <h3>Portfolio Website</h3>
+                <p>A personal website to showcase my projects, built using HTML, CSS, and JavaScript.</p>
+                <a href="#" class="btn">View Project</a>
+            </div>
+
+            <div class="project">
+                <h3>To-Do App</h3>
+                <p>A simple to-do list app with task filtering and local storage support. Built using JavaScript.</p>
+                <a href="#" class="btn">View Project</a>
+            </div>
+
+            <div class="project">
+                <h3>Responsive Blog Template</h3>
+                <p>A mobile-friendly blog layout with CSS Grid and Flexbox. Clean and minimal.</p>
+                <a href="#" class="btn">View Project</a>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul class="features-list">
+                <li>💻 HTML, CSS, JavaScript</li>
+                <li>⚙️ React, Vue.js</li>
+                <li>🛠 Git & GitHub</li>
+                <li>📦 Node.js, Express</li>
+                <li>🎨 Figma, Adobe XD</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>You can reach me at: <a href="mailto:you@example.com">you@example.com</a></p>
+            <p>Or connect on <a href="https://linkedin.com" target="_blank">LinkedIn</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
